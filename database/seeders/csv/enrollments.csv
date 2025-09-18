@@ -1,0 +1,4 @@
+学生番号,クラスコード,成績,氏名,メールアドレス,科目コード,科目名,学部名,学期
+B20CN123,CS101-T2S,8.5,Nguyen Van An,an.nv@university.edu,CS101,Object-Oriented Programming,Information Technology Faculty,Spring 2025
+B20KT456,EC202-C4S,9.0,Tran Thi Binh,binh.tt@university.edu,EC202,Microeconomics,Economics Faculty,Spring 2025
+B20CN123,EC202-C4S,7.0,Nguyen Van An,an.nv@university.edu,EC202,Microeconomics,Economics Faculty,Spring 2025
